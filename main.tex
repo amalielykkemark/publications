@@ -1,5 +1,5 @@
 \documentclass{article}
-\usepackage[margin=3cm]{geometry}
+\usepackage[left=2cm,right=2cm,top=2cm, bottom=2cm]{geometry}
 \usepackage[
     sorting=ydnt,
     giveninits=true,
@@ -17,14 +17,14 @@
 
 
 % % Gør 'Møller' fed i forfatterlisten
-% \renewcommand*{\mkbibnamefamily}[1]{%
+%\renewcommand*{\mkbibnamefamily}[1]{%
 %   \IfStrEq{#1}{Møller}
 %     {\textbf{#1}}%
 %     {#1}}
-% \renewcommand*{\mkbibnamegiven}[1]{%
-%   \IfStrEq{#1}{A~L}
-%     {\textbf{#1}}%
-%     {#1}}
+ %\renewcommand*{\mkbibnamegiven}[1]{%
+ %  \IfStrEq{#1}{A~L}
+ %    {\textbf{#1}}%
+ %    {#1}}
 
 \title{Full publication list}
 \author{Amalie Lykkemark Møller}
@@ -34,11 +34,14 @@
   \clearfield{doi}%
   % \clearfield{url}%
   \clearfield{issn}
+  \clearfield{month}
  }
  
 \begin{document}
-
 \maketitle
+\noindent I have published 30 peer-reviewed articles, 1 editorial, 1 PhD dissertation, and 1 preprint. \\
+First authorships: 7, last authorships: 1. \\
+H index: 10, i10-index: 10, and total citations 266 (Google Scholar, \today). 
 
 \nocite{*} 
 \printbibliography[type=article,title={Peer-reviewed publications}]
